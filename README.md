@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=YASH%20KUMAR%20MISHRA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Full%20Stack%20Engineer&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+%7C+Cloud+Computing;Full+Stack+%7C+Product+Engineering;B.Tech+CSE+(AI+%26+ML)+%40+Parul+University;BS+Data+Science+%40+IIT+Madras" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+%26+Machine+Learning;Senior+UI+Designer+%7C+iOS+Developer;Generative+AI+%7C+Cloud+Computing;Full+Stack+%7C+Product+Engineering;B.Tech+CSE+(AI+%26+ML)+%40+Parul+University;BS+Data+Science+%40+IIT+Madras" alt="Typing SVG" />
 
 <br/>
 
@@ -34,11 +34,11 @@
 <div align="center">
 
 ```yaml
-name: "Yash Kumar Mishra"
-role: "Software Engineer | AI/ML Enthusiast | Full Stack Developer"
-education: ["B.Tech CSE (AI & ML) — Parul University", "BS Data Science — IIT Madras"]
-focus: ["Artificial Intelligence", "Generative AI", "Full Stack Engineering", "Cloud Computing"]
-mindset: "Product-first engineering, grounded in measurable outcomes"
+Name: "Yash Kumar Mishra"
+Role: "Software Engineer | AI/ML Enthusiast | Full Stack Developer"
+Education: ["B.Tech CSE (AI & ML) — Parul University", "BS Data Science — IIT Madras"]
+Focus: ["Artificial Intelligence", "Generative AI", "Full Stack Engineering", "Cloud Computing"]
+Mindset: "Product-first engineering, grounded in measurable outcomes"
 ```
 
 </div>
