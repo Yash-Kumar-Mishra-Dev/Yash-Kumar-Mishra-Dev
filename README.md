@@ -15,13 +15,13 @@
 <a href="https://linkedin.com/in/yash-kumar-mishra-dev"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1E1B2E"/></a>
 <a href="https://linkedin.com/in/yash-kumar-mishra-dev"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1B2E"/></a>
 <a href="mailto:ykmishra2009@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E1B2E"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1B2E"/></a>
+<a href="https://github.com/Yash-Kumar-MIshra-Dev"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1B2E"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=8b5cf6&labelColor=1E1B2E" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=7c3aed&labelColor=1E1B2E&label=Followers"/>
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=6d28d9&labelColor=1E1B2E&label=Stars"/>
+<img src="https://komarev.com/ghpvc/?username=Yash-Kumar-MIshra-Dev&style=for-the-badge&color=8b5cf6&labelColor=1E1B2E" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/Yash-Kumar-MIshra-Dev?style=for-the-badge&color=7c3aed&labelColor=1E1B2E&label=Followers"/>
+<img src="https://img.shields.io/github/stars/Yash-Kumar-MIshra-Dev?style=for-the-badge&color=6d28d9&labelColor=1E1B2E&label=Stars"/>
 
 </div>
 
@@ -124,7 +124,7 @@ Geo-matching algorithm connecting surplus food sources to NGOs and shelters to r
 | **Performance** | Proximity-based geo-matching for real-time routing |
 | **Security** | N/A — prototype/MVP stage |
 | **Impact** | Top 3 of 2,000+ teams, IIM Indore National Hackathon |
-| **Repository** | [View Repository](https://github.com/YOUR_GITHUB_USERNAME/annapurna) |
+| **Repository** | [View Repository](https://github.com/Yash-Kumar-MIshra-Dev/annapurna) |
 
 A team-built solution (4 members) tackling the logistics gap between food surplus and food insecurity. Currently in prototype/MVP stage, with continued refinement planned ahead of a real-world pilot.
 
@@ -143,7 +143,7 @@ Route optimization system using real-time demand signals to dynamically adjust b
 | **Performance** | ~25% simulated wait-time reduction |
 | **Security** | N/A — academic/hackathon project |
 | **Impact** | Dynamic scheduling model validated via simulation |
-| **Repository** | [View Repository](https://github.com/YOUR_GITHUB_USERNAME/smart-bus-optimization) |
+| **Repository** | [View Repository](https://github.com/Yash-Kumar-MIshra-Dev/smart-bus-optimization) |
 
 Built using simulated and publicly available demand data; roadmap includes integrating real-time GPS and traffic APIs for live validation.
 
@@ -162,7 +162,7 @@ Multi-role e-commerce platform with cart, checkout, order history, and seller ma
 | **Performance** | 30% codebase reduction via React component refactor |
 | **Security** | Role-based access across buyer/seller modules |
 | **Impact** | Functional full-stack prototype demonstrating MERN proficiency |
-| **Repository** | [View Repository](https://github.com/YOUR_GITHUB_USERNAME/ecommerce-platform) |
+| **Repository** | [View Repository](https://github.com/Yash-Kumar-MIshra-Dev/ecommerce-platform) |
 
 A personal project built to deepen full-stack engineering skills, later refactored using cleaner React component patterns to significantly reduce codebase size without losing functionality.
 
@@ -181,7 +181,7 @@ Buyer-seller negotiation platform with authentication and real-time product list
 | **Performance** | Real-time product listing updates |
 | **Security** | JWT-based authentication |
 | **Impact** | End-to-end buyer-seller negotiation flow |
-| **Repository** | [View Repository](https://github.com/YOUR_GITHUB_USERNAME/b2b-platform) |
+| **Repository** | [View Repository](https://github.com/Yash-Kumar-MIshra-Dev/b2b-platform) |
 
 Covers authentication, product management, and order processing — designed and documented as a personal deep-dive into secure backend architecture.
 
@@ -215,6 +215,18 @@ Contributing bug fixes and feature enhancements to open-source repositories via 
 - Collaborated with maintainers following open-source contribution workflows
 
 <img src="https://img.shields.io/badge/Open%20Source-1E1B2E?style=flat-square&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Git-1E1B2E?style=flat-square&logo=git&logoColor=F05032"/>
+
+<br/>
+
+**Project Admin & Open Source Contributor**
+**Elite Coders Summer of Code (ESSoC)** · Jul 2026 – Present
+
+Serving as Project Admin while actively contributing to open-source repositories under the program.
+
+- Managing project administration — reviewing contributions, coordinating contributors, and maintaining project quality
+- Contributing bug fixes and feature enhancements as an active open-source contributor
+
+<img src="https://img.shields.io/badge/Open%20Source-1E1B2E?style=flat-square&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Project%20Management-1E1B2E?style=flat-square&labelColor=1E1B2E&color=A78BFA"/> <img src="https://img.shields.io/badge/Git-1E1B2E?style=flat-square&logo=git&logoColor=F05032"/>
 
 <br/>
 
@@ -315,12 +327,12 @@ Founded and scaled an EdTech platform for JEE aspirants.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Yash-Kumar-MIshra-Dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yash-Kumar-MIshra-Dev&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-Kumar-MIshra-Dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="49%"/>
 
 </div>
 
@@ -330,7 +342,7 @@ Founded and scaled an EdTech platform for JEE aspirants.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=discord&no-frame=true&column=7&margin-w=8&margin-h=8"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Yash-Kumar-MIshra-Dev&theme=discord&no-frame=true&column=7&margin-w=8&margin-h=8"/>
 
 </div>
 
@@ -340,7 +352,7 @@ Founded and scaled an EdTech platform for JEE aspirants.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-Kumar-MIshra-Dev&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9"/>
 
 </div>
 
@@ -350,7 +362,7 @@ Founded and scaled an EdTech platform for JEE aspirants.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/Yash-Kumar-MIshra-Dev/Yash-Kumar-MIshra-Dev/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
 
@@ -388,7 +400,7 @@ open_to:
 
 <a href="mailto:ykmishra2009@gmail.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E1B2E"/></a>
 <a href="https://linkedin.com/in/yash-kumar-mishra-dev"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1B2E"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1B2E"/></a>
+<a href="https://github.com/Yash-Kumar-MIshra-Dev"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1B2E"/></a>
 <a href="https://linkedin.com/in/yash-kumar-mishra-dev"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1E1B2E"/></a>
 
 </div>
@@ -402,3 +414,4 @@ open_to:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=150&section=footer"/>
 
 </div>
+
